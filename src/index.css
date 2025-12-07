@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    transition: all 0.1s ease;
+    background-color: #000000;
+    color: white;
+}
+
+canvas{
+    pointer-events: none;
+}
+
+span.growing{
+    background-color: red;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+* {
+    user-select: none;
+}
+
+
